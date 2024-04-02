@@ -19,7 +19,7 @@ Docker enables us to package an application with all of its dependencies into a 
 * When prompted, ensure the Use WSL 2 instead of Hyper-V option on the Configuration page is selected or not depending on your choice of backend.
 *Follow the installation wizard's prompts to complete the installation.  
 * When the installation is done hit close and congrats now you have Doker desktop on your computer 
-> If you faced problems in installing Doker you can follow the steps from her to help you in solving theme:[https://docs.docker.com/desktop/install/windows-install/](Doker Hub)
+> If you faced problems in installing Doker you can follow the steps from her to help you in solving theme:https://docs.docker.com/desktop/install/windows-install (Doker Hub)
 ### Here are the general steps to install Docker for _macOS_:
 1. Download the installer.
 2. Double-click the downloaded`.dmg`file to mount the disk image. 
