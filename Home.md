@@ -21,7 +21,10 @@ Docker enables us to package an application with all of its dependencies into a 
 1. Download the installer.
 2. Double-click the downloaded`.dmg`file to mount the disk image. 
 3. Drag the Docker icon to the Applications folder.
-4.Open Docker from the Applications folder and follow the instructions to install Docker Desktop.
+4. Open Docker from the Applications folder and follow the instructions to install Docker Desktop.
+
+***
+
 
 
 
