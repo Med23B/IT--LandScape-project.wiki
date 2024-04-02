@@ -4,8 +4,16 @@ Docker" refers to a set of platform-as-a-service products that use OS-level virt
 Containers are lightweight, portable, and self-sufficient, containing everything needed to run the software application: code, runtime, system tools, system libraries, and settings.
 Docker enables us to package an application with all of its dependencies into a standardized unit, ensuring that it will run consistently on any infrastructure. With this we eliminate the "it works on my machine" problem that encountered when deploying software across different environments.
 ## Key elements of doker:
-1. **Docker Engine:** The runtime environment for containers, which runs on the host system and manages the containers.
-2. **Docker Image:** A lightweight, standalone, executable package that includes everything needed to run a piece of software, including the code, runtime, libraries, and dependencies.
-3. **Docker Container:** An instance of a Docker image that runs as a separate process on the host system. Containers are isolated from each other and from the host system, but share the same kernel.
-4. **Docker Hub:** A cloud-based repository where Docker users can find, store, and share Docker images.
-
+1. **Docker Engine:** This is the core of Docker, which is a lightweight runtime and tooling that manages Docker containers. It comprises several components, including a server, REST API, and a command-line interface (CLI) client.
+2. **Docker Image:** A lightweight, standalone, executable package that includes everything needed to run a piece of software, including the code, runtime, libraries, and dependencies.Images are the basis for containers.
+3. **Docker Container:**A container is a runtime instance of a Docker image. It is an isolated environment that encapsulates the application and its dependencies, running as a separate process on the host system. Containers can be started, stopped, moved, and deleted independently.
+4. **Dockerfile:** A Dockerfile is a text file that contains instructions for building a Docker image. It specifies the steps needed to create an image, including the base image, environment setup, application configuration, and container execution settings.
+5. **Docker Hub:** A cloud-based repository where Docker users can find, store, and share Docker images.
+## How to Insatl Doker in your Operating System.
+### Here are the general steps to install Docker for Windows:
+1. Download the Docker Desktop installer from the [https://docs.docker.com/desktop/install/windows-install/](Doker Hub).
+*Once installed,double-click the installer to run it. 
+* When prompted, ensure the Use WSL 2 instead of Hyper-V option on the Configuration page is selected or not depending on your choice of backend.
+*Follow the installation wizard's prompts to complete the installation.  
+* When the installation is done hit close and congrats now you have Doker desktop on your computer 
+> If you faced problems in installing Doker her in the link you can find the informations
