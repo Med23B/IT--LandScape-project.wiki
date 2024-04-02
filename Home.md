@@ -11,9 +11,9 @@ Docker enables us to package an application with all of its dependencies into a 
 5. **Docker Hub:** A cloud-based repository where Docker users can find, store, and share Docker images.
 ## How to Insatl Doker in your Operating System.
 ### Here are the general steps to install Docker for Windows:
-1. Download the Docker Desktop installer from the [https://docs.docker.com/desktop/install/windows-install/](Doker Hub).
+1. Download the Docker Desktop installer.
 *Once installed,double-click the installer to run it. 
 * When prompted, ensure the Use WSL 2 instead of Hyper-V option on the Configuration page is selected or not depending on your choice of backend.
 *Follow the installation wizard's prompts to complete the installation.  
 * When the installation is done hit close and congrats now you have Doker desktop on your computer 
-> If you faced problems in installing Doker her in the link you can find the informations
+> If you faced problems in installing Doker you can follow the steps from her to help you in solving theme:[https://docs.docker.com/desktop/install/windows-install/](Doker Hub)
