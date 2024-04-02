@@ -17,3 +17,16 @@ Docker enables us to package an application with all of its dependencies into a 
 *Follow the installation wizard's prompts to complete the installation.  
 * When the installation is done hit close and congrats now you have Doker desktop on your computer 
 > If you faced problems in installing Doker you can follow the steps from her to help you in solving theme:[https://docs.docker.com/desktop/install/windows-install/](Doker Hub)
+### Here are the general steps to install Docker for:
+1. Download the installer.
+2.Double-click the downloaded`.dmg`file to mount the disk image. 
+3.Drag the Docker icon to the Applications folder.
+4.Open Docker from the Applications folder and follow the instructions to install Docker Desktop.
+
+
+
+
+
+
+
+
