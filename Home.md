@@ -9,21 +9,24 @@ Docker enables us to package an application with all of its dependencies into a 
 3. **Docker Container:**A container is a runtime instance of a Docker image. It is an isolated environment that encapsulates the application and its dependencies, running as a separate process on the host system. Containers can be started, stopped, moved, and deleted independently.
 4. **Dockerfile:** A Dockerfile is a text file that contains instructions for building a Docker image. It specifies the steps needed to create an image, including the base image, environment setup, application configuration, and container execution settings.
 5. **Docker Hub:** A cloud-based repository where Docker users can find, store, and share Docker images.
+
+***
+
 ## How to Insatl Doker in your Operating System.
-### Here are the general steps to install Docker for Windows:
+### Here are the general steps to install Docker for _Windows_:
 1. Download the Docker Desktop installer.
 *Once installed,double-click the installer to run it. 
 * When prompted, ensure the Use WSL 2 instead of Hyper-V option on the Configuration page is selected or not depending on your choice of backend.
 *Follow the installation wizard's prompts to complete the installation.  
 * When the installation is done hit close and congrats now you have Doker desktop on your computer 
 > If you faced problems in installing Doker you can follow the steps from her to help you in solving theme:[https://docs.docker.com/desktop/install/windows-install/](Doker Hub)
-### Here are the general steps to install Docker for:
+### Here are the general steps to install Docker for _macOS_:
 1. Download the installer.
 2. Double-click the downloaded`.dmg`file to mount the disk image. 
 3. Drag the Docker icon to the Applications folder.
 4. Open Docker from the Applications folder and follow the instructions to install Docker Desktop.
 
-***
+### Here are the general steps to install Docker for _Linux_:
 
 
 
