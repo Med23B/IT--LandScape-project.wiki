@@ -27,8 +27,8 @@ Docker enables us to package an application with all of its dependencies into a 
 4. Open Docker from the Applications folder and follow the instructions to install Docker Desktop.
 
 ### Here are the general steps to install Docker for _Linux_:
-intstalling doker can be a bit  triky because there are various Linux distributions here i'll give an exmaple on how to install it on Ubuntu.
-Here's a general method for Ubuntu:
+Installing Docker can be a bit tricky because there are various Linux distributions. Here, I'll provide an example of how to install it on Ubuntu.
+Below is a general method for Ubuntu:
 1. sudo apt-get update
 2. sudo apt-get install apt-transport-https ca-certificates curl software-properties-common
 3. curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
