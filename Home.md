@@ -6,7 +6,7 @@ Docker enables us to package an application with all of its dependencies into a 
 ## Key elements of doker:
 1. **Docker Engine**: This is the core of Docker, which is a lightweight runtime and tooling that manages Docker containers. It comprises several components, including a server, REST API, and a command-line interface (CLI) client.
 2. **Docker Image**:A lightweight, standalone, executable package that includes everything needed to run a piece of software, including the code, runtime, libraries, and dependencies.Images are the basis for containers.
-3. **Docker Container:**A container is a runtime instance of a Docker image. It is an isolated environment that encapsulates the application and its dependencies, running as a separate process on the host system. Containers can be started, stopped, moved, and deleted independently.
+3. **Docker Container**: a container is a runtime instance of a Docker image. It is an isolated environment that encapsulates the application and its dependencies, running as a separate process on the host system. Containers can be started, stopped, moved, and deleted independently.
 4. **Dockerfile:** A Dockerfile is a text file that contains instructions for building a Docker image. It specifies the steps needed to create an image, including the base image, environment setup, application configuration, and container execution settings.
 5. **Docker Hub:** A cloud-based repository where Docker users can find, store, and share Docker images.
 
