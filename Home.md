@@ -36,8 +36,9 @@ Below is a general method for Ubuntu:
 5. sudo apt-get update
 6. sudo apt-get install docker-ce
 ### Sources for help if Fced with problems installing Doker.
-1. https://docs.docker.com/get-docker/
-1. if you are not to much of a reader her you can find videos that help in installing doker:
+1. You like to read and follow the steps her is your place:
+* https://docs.docker.com/get-docker/
+2. If you prefer video tutorials, there are many resources available on platforms like YouTube that can help you with installing Docker.
 * For Windows and macOS:  https://youtu.be/8Ev1aXl7TGY?si=-FPW5fyJbn0T_vbq
 * For linux -> Ubuntu  : https://youtu.be/O2Ec0iFD__o?si=qtkoaMfLcf8VrYE5
 
