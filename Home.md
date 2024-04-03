@@ -35,7 +35,11 @@ Below is a general method for Ubuntu:
 4. sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
 5. sudo apt-get update
 6. sudo apt-get install docker-ce
-
+### Sources for help if Fced with problems installing Doker.
+1. https://docs.docker.com/get-docker/
+1. if you are not to much of a reader her you can find videos that help in installing doker:
+* For Windows and macOS:  https://youtu.be/8Ev1aXl7TGY?si=-FPW5fyJbn0T_vbq
+* For linux -> Ubuntu  : https://youtu.be/O2Ec0iFD__o?si=qtkoaMfLcf8VrYE5
 
 
 
