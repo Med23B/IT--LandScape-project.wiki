@@ -43,18 +43,6 @@ her is an example you can follow:
 * For linux -> Ubuntu  : https://youtu.be/O2Ec0iFD__o?si=qtkoaMfLcf8VrYE5
 
 ***
-# Basic commands of Doker.
-Docker has various basic commands, but I'm going to focus on just four. They are as follows:
-1. **docker run**: This command is used to create and start a new container based on a Docker image.`docker run <image_name>` 
-2. **docker build**: This command is used to build a Docker image from a Dockerfile. Here's the basic syntax of the docker build command:
-`docker build [OPTIONS] PATH | URL | -`
-* [OPTIONS]: Optional flags and options that you can pass to customize the build process,for example:
-> *   `-t, --tag` --> Specifies a name and optional tag for the image being built `docker build -t myimage:latest `
-> *   `--pull` --> Forces Docker to always pull the latest version of the base image before building. `docker build -t myimage:latest --pull `
-* PATH | URL | -: Specifies the build context. This can be a local directory path containing the Dockerfile, a URL to a Git repository, or "-" to read the build context from stdin,example `./myapp` 
-3. **docker ps**: This command is used to list all running containers.`docker ps`
-4. **docker images**: This command is used to list all Docker images that are available on your system.`docker images`
-
 
 
 
