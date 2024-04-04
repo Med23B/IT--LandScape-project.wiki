@@ -9,4 +9,6 @@ Docker has various basic commands, but I'm going to focus on just four. They are
 * PATH | URL | -: Specifies the build context. This can be a local directory path containing the Dockerfile, a URL to a Git repository, or "-" to read the build context from stdin,example `./myapp` 
 3. **docker ps**: This command is used to list all running containers.`docker ps`
 4. **docker images**: This command is used to list all Docker images that are available on your system.`docker images`
-
+## Dockerfile:
+Dockerfile is a text file used to define the instructions needed to build a Docker image. It serves as a blueprint for creating a Docker container with all the necessary dependencies, configurations, and code.
+Dockerfile is written by using simple syntax and contain a series of commands that are executed sequentially to build the desired image.
