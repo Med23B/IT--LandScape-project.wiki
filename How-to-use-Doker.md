@@ -29,4 +29,7 @@ Dockerfile is written by using simple syntax and contain a series of commands th
 
 2. after that Open a terminal or command of prompt of your choice and then navigate to the directory containing the Dockerfile and your application files.
 3.  when your are at the right directory,run the following command to build the Docker image: 
-* `docker build -t getting-started .` : This command will build a Docker image named '**getting-started**' using the Dockerfile ,The . at the end of the docker build command tells that Docker should look for the Dockerfile in the current directory.
+* `docker build -t getting-started .` : This command will build a Docker image named **getting-started** using the Dockerfile ,The . at the end of the docker build command tells that Docker should look for the Dockerfile in the current directory.
+## Starting App Container
+Now that we have an image, let's run the application! To do so, we will use the docker run command:
+* `docker run -dp 3000:3000 getting-started` : This command starts a container named **getting-started** in detached mode (-d) and (-p) creating a mapping between the host's port 3000 to the container's port 3000. Without the port mapping, we wouldn't be able to access the application.
