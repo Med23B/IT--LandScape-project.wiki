@@ -11,4 +11,18 @@ Docker has various basic commands, but I'm going to focus on just four. They are
 4. **docker images**: This command is used to list all Docker images that are available on your system.`docker images`
 ## Dockerfile:
 Dockerfile is a text file used to define the instructions needed to build a Docker image. It serves as a blueprint for creating a Docker container with all the necessary dependencies, configurations, and code.
-Dockerfile is written by using simple syntax and contain a series of commands that are executed sequentially to build the desired image.
+Dockerfile is written by using simple syntax and contain a series of commands that are executed sequentially to build the desired image here a simple Dockerfile for building a Node.js application image
+
+`FROM node:18-alpine` : Specifies the base image to use, which is the official Node.js 18 Alpine image. This image is based on Alpine Linux.
+
+`WORKDIR /app` : Sets the working directory inside the container to /app. This is where subsequent instructions will be executed from.
+
+`COPY . .` : Copies the application files from the host machine's current directory (where the Dockerfile is located) to the /app directory inside the container (.) The first (.) represents the source directory on the host, and the second . represents the destination directory in the container.
+
+`RUN yarn install --production` : Runs the yarn install command inside the container to install dependencies specified in the package.json file. The --production flag ensures that only production dependencies are installed, excluding development dependencies.
+
+`CMD ["node", "src/index.js"]` : Specifies the default command to run when the container starts. In this case, it runs the node src/index.js command, assuming that your Node.js application entry point file is located at src/index.js.
+
+1. After making our docker file we save it in the root directory where the Node.js application project.  
+
+
