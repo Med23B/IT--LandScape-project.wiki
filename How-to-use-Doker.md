@@ -23,6 +23,10 @@ Dockerfile is written by using simple syntax and contain a series of commands th
 
 `CMD ["node", "src/index.js"]` : Specifies the default command to run when the container starts. In this case, it runs the node src/index.js command, assuming that your Node.js application entry point file is located at src/index.js.
 
-1. After making our docker file we save it in the root directory where the Node.js application project.  
+1. After making our docker file we save it in the root directory where the Node.js application project as you can see in the screen attached
 
+![](https://github.com/Med23B/IT--LandScape-project/blob/main/Wiki_images/Dockerfile.png)  
 
+2. after that Open a terminal or command of prompt of your choice and then navigate to the directory containing the Dockerfile and your application files.
+3.  when your are at the right directory,run the following command to build the Docker image: 
+* `docker build -t getting-started .` : This command will build a Docker image named '**getting-started**' using the Dockerfile ,The . at the end of the docker build command tells that Docker should look for the Dockerfile in the current directory.
