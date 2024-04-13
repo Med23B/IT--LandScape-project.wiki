@@ -28,17 +28,17 @@ Docker enables us to package an application with all of its dependencies into a 
 ### Here are the general steps to install Docker for _Linux_:
 Installing Docker can be a bit tricky because there are various Linux distributions. Here, I'll provide an example of how to install it on Ubuntu.
 Below is a general method for Ubuntu:
-1. sudo apt-get update
-2. sudo apt-get install apt-transport-https ca-certificates curl software-properties-common
-3. curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
-4. sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
-5. sudo apt-get update
-6. sudo apt-get install docker-ce
-### Sources for help if Fced with problems installing Doker.
-1. You like to read and follow the steps her is your place:
+1. `sudo apt-get update`
+2. `sudo apt-get install apt-transport-https ca-certificates curl software-properties-common`
+3. `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
+4. `sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"`
+5. `sudo apt-get update`
+6. `sudo apt-get install docker-ce`
+### Sources for help if encountered with problems while installing Doker.
+1. If you like to read and follow the steps her is  where you belong:
 * https://docs.docker.com/get-docker/
 2. If you prefer video tutorials, there are many resources available on platforms like YouTube that can help you with installing Docker.
-her is an example you can follow:
+her is an example that can help you:
 * For Windows and macOS:  https://youtu.be/8Ev1aXl7TGY?si=-FPW5fyJbn0T_vbq
 * For linux -> Ubuntu  : https://youtu.be/O2Ec0iFD__o?si=qtkoaMfLcf8VrYE5
 
