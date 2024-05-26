@@ -9,6 +9,8 @@
       * In the directory Create a docker-compose.yml file with the configuration needed to host wordpress localy on your computer for me i used this configuration: 
 
           
+      ![config-wordpress](https://github.com/Med23B/IT--LandScape-project/assets/160884344/e6d3c0ab-b56b-4336-83eb-6d3e2cb971c6)
+
 
 4. With the Docker Compose file created, run the following command in the same wordpress directory to create and [start the containers] `docker compose up -d`
 5. Complete the WordPress Installation on the localhost you have chosen.
