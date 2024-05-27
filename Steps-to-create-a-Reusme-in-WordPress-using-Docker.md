@@ -14,5 +14,18 @@
 
 4. With the Docker Compose file created, run the following command in the same wordpress directory to create and [start the containers] `docker compose up -d`
 5. Complete the WordPress Installation on the localhost you have chosen.
+* chose a language then proceed the installation.
 
      ![téléchargement](https://github.com/Med23B/IT--LandScape-project/assets/160884344/d4ee4158-7e96-4708-8e97-0d9e4cea2363)
+
+* Fill in your site name, username, password, and email then hit install wordpress.
+
+![zxxIj](https://github.com/Med23B/IT--LandScape-project/assets/160884344/e5d736da-e5cb-4f8a-bdad-25656b5b5645)
+
+* when install finishes, a success message will pop up, log in using your newly created details.
+
+* After loging in, you’ll be presented by the main WordPress dashboard screen.
+
+![wordpress UI](https://github.com/Med23B/IT--LandScape-project/assets/160884344/15f3e96b-c0a5-4cdd-a13f-3c6588d49d23)
+
+
