@@ -13,6 +13,14 @@
 
 
 4. With the Docker Compose file created, run the following command in the same wordpress directory to create and [start the containers] `docker compose up -d`
+
+## Usefull links:
+
+* you dont have docker dont worry check her there ie a whole explaination over docker 
+
+* if you faced problems wwhile Setting Up the WordPress Container on Docker go to wordpress documentation via this link https://hub.docker.com/_/wordpress
+
+
 5. Complete the WordPress Installation on the localhost you have chosen.
 * chose a language then proceed the installation.
 
