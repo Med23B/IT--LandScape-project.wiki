@@ -14,7 +14,7 @@
 </details>
 
 <details>
-<summary>WordPress</summary>
+<summary>MongoDb</summary>
 
 1. [MongoDb](https://github.com/Med23B/IT--LandScape-project/wiki/3.-MongoDb)
 2. [Steps to Set Up MongoDB](https://github.com/Med23B/IT--LandScape-project/wiki/3.1-Steps-to-Set-Up-MongoDB)
