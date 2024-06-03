@@ -25,5 +25,5 @@
 
 <details>
 <summary>CI/CD</summary>
-1. [Ci/CD](https://github.com/Med23B/IT--LandScape-project/wiki/CI-CD)
+1. [CI-CD](https://github.com/Med23B/IT--LandScape-project/wiki/CI-CD)
 </details>
