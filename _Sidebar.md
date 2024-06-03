@@ -1,7 +1,6 @@
 <details>
 <summary>Docker</summary>
 
-0. [home](https://github.com/Med23B/IT--LandScape-project/wiki)
 1. [Docker](https://github.com/Med23B/IT--LandScape-project/wiki/1.-Docker)
 2. [Docker file and making of an image](https://github.com/Med23B/IT--LandScape-project/wiki/1.2.-Dockerfile-and-making-of-an-image)
 3. [Docker Compose](https://github.com/Med23B/IT--LandScape-project/wiki/1.3.-Docker-compose)
