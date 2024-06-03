@@ -9,7 +9,9 @@
 <summary>WordPress</summary>
 
 1. [WordPress](https://github.com/Med23B/IT--LandScape-project/wiki/2.-WordPress)
-2. [Setting up WordPress using Docker](https://github.com/Med23B/IT--LandScape-project/wiki/2.1-Steps-to-create-a-Reusme-in-WordPress-using-Docker)
+
+2. [Setting up WordPress using Docker](https://github.com/Med23B/IT--LandScape-project/wiki/2.1-Setting-up--WordPress-using-Docker)
+
 3. [Steps to make a Resume in wordpress](https://github.com/Med23B/IT--LandScape-project/wiki/2.2-Steps-to-make-a-Resume-in-wordpress)
 </details>
 
