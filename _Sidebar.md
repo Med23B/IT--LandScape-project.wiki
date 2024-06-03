@@ -18,4 +18,5 @@
 
 1. [MongoDb](https://github.com/Med23B/IT--LandScape-project/wiki/3.-MongoDb)
 2. [Steps to Set Up MongoDB](https://github.com/Med23B/IT--LandScape-project/wiki/3.1-Steps-to-Set-Up-MongoDB)
+3. [How to use MongoDb](https://github.com/Med23B/IT--LandScape-project/wiki/3.2-how-to-use-mongoDb)
 </details>
