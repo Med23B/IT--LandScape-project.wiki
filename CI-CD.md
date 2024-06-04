@@ -26,4 +26,4 @@ CI/CD is essential for modern software development because it:
 for this project i'll be using Github actions
 **GitHub Actions**:
 1. Create a `.github/workflows` directory in your repository.
-2. Add a YAML file for your workflow configuration.
+2. Add a YAML file for your workflow configuration make sure to name it WITHout Spaces between words see the example bellow 
