@@ -121,3 +121,6 @@ jobs:
 
 4. Add Secrets for Secure Data
 5. Commit Your Workflow
+* Once you've defined your workflow, click commit changes.
+* Add a commit message and choose to commit directly to the main branch or create a new branch in this documentation i made a  new branch and name it `release` because its mentioned in the yaml file you can name it what ever you want just dont forget the change the name in the yaml file.
+* Click `Commit changes` if you want to commit to the main  or `Propose changes` if you choose to make a new branch.
