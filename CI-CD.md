@@ -118,3 +118,6 @@ jobs:
       
 `````
  The above workflow is triggered by a push to the release branch. It starts by checking out the GitHub repository and using the login action to authenticate with the container registry. then it extracts labels and tags for the Docker image. Finally, it builds the Docker image using the build-push action and publishes it to the container registry.
+
+4. Add Secrets for Secure Data
+5. Commit Your Workflow
